@@ -13,6 +13,7 @@ import { Button } from 'src/ui/button';
 import { RadioGroup } from 'src/ui/radio-group';
 import { Select } from 'src/ui/select';
 import { Separator } from 'src/ui/separator';
+import { Text } from 'src/ui/text';
 
 import type { ArticleStateType, OptionType } from '@/constants/articleProps.ts';
 import type { FormEvent } from 'react';
@@ -90,6 +91,9 @@ export const ArticleParamsForm = ({
       />
       <aside className={clsx(styles.container, { [styles.container_open]: isOpen })}>
         <form className={styles.form} onSubmit={handleApply} onReset={handleReset}>
+          <Text as="h2" size={31} weight={800} uppercase>
+            Задайте параметры
+          </Text>
           <Select
             title="Шрифт"
             options={fontFamilyOptions}
